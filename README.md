@@ -1,2 +1,2 @@
-[![Launch Interactive CLI]https://dweepangainjob-oss.github.io/dweepangainjob-oss/
+[![Launch Interactive CLI][https://dweepangainjob-oss.github.io/dweepangainjob-oss/]
 
